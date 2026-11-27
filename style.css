@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #e6f0ff;
+}
+
+
+h1 {
+    color: darkblue;
+}
+
+
+.score {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 8px;
+    justify-content: center;
+    margin: 20px;
+}
+
+
+.game button {
+    height: 80px;
+    font-size: 30px;
+    background: white;
+    border: 2px solid blue;
+    cursor: pointer;
+}
+
+
+.reset {
+    padding: 10px 25px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
